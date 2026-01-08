@@ -15,4 +15,3 @@ const factorial = (number) => {
 };
 
 console.log(factorial(5));
-// n!=n×(n−1)!for n≥1
